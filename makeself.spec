@@ -1,7 +1,7 @@
 Summary:	Make self-extractable archives on Unix
 Name:		makeself
 Version:	2.1.5
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Applications
 Source0:	http://megastep.org/makeself/%{name}-%{version}.run
