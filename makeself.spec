@@ -1,12 +1,12 @@
 Summary:	Make self-extractable archives on Unix
 Name:		makeself
-Version:	2.1.5
-Release:	2
+Version:	2.7.1
+Release:	1
 License:	GPL v2
 Group:		Applications
-Source0:	http://megastep.org/makeself/%{name}-%{version}.run
-# Source0-md5:	85f03bd3602fd55debec6ae449f7c15c
-URL:		http://megastep.org/makeself/
+Source0:	https://github.com/megastep/makeself/releases/download/release-%{version}/%{name}-%{version}.run
+# Source0-md5:	7f7bde187dfa211dbc44424906748e8e
+URL:		https://makeself.io/
 BuildRequires:	sed >= 4.0
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
@@ -45,7 +45,7 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(644,root,root,755)
-%doc README TODO
+%doc README.md
 %attr(755,root,root) %{_bindir}/makeself*
 %{_datadir}/misc/makeself-header.sh
 %{_mandir}/man1/makeself.1*
